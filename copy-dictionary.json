@@ -1,0 +1,1923 @@
+{
+  "_meta": {
+    "app": "Nhort KonJruk (ញាត់កូនជ្រូក)",
+    "version": "1.0.0",
+    "locales": {
+      "km": "Khmer (ខ្មែរ) — default",
+      "en": "English"
+    },
+    "keyFormat": "<namespace>.<screenOrGroup>.<item>; every leaf is {km, en}. Keys match the copy tables in screens-1-to-5.md and screens-6-to-10.md.",
+    "interpolation": "ICU-style {name} placeholders: {n} integer, {amount} pre-formatted currency string, {jar}/{badge}/{name} user text, {date} pre-formatted date, {rate} riel per dollar, {s} seconds.",
+    "numerals": "Amounts, PINs and dates use Western digits with tabular figures in both locales. Khmer numerals (០–៩) appear only inside fixed Khmer prose (e.g. ៣ រូប).",
+    "currency": {
+      "usd": "$1,240.50 — prefix, 2 decimals",
+      "khr": "5,086,050 ៛ — suffix after U+2009 thin space, no decimals",
+      "approx": "Prefix converted values with ≈"
+    },
+    "typography": "Render km with Kantumruy Pro at line-height ≥1.45; do not truncate Khmer mid-cluster — wrap to 2 lines instead.",
+    "languageRule": "One language per screen: Khmer mode shows only km strings (Kantumruy Pro), English mode only en strings (Fredoka). In Figma every string is a variable in the 'Language' collection with modes ខ្មែរ / English.",
+    "figmaSync": "Synced from Figma 'Language' variables (str/*) on 2026-11-29. Figma variable path a/b/c == key a.b.c; a/b/short → a.bShort, a/b/sample → a.bSample."
+  },
+  "common": {
+    "apply": {
+      "km": "អនុវត្ត",
+      "en": "Apply"
+    },
+    "back": {
+      "km": "ត្រឡប់ក្រោយ",
+      "en": "Back"
+    },
+    "cancel": {
+      "km": "បោះបង់",
+      "en": "Cancel"
+    },
+    "claim": {
+      "km": "ទទួល",
+      "en": "Claim"
+    },
+    "clear": {
+      "km": "សម្អាត",
+      "en": "Clear"
+    },
+    "clearFilters": {
+      "km": "សម្អាតតម្រង",
+      "en": "Clear filters"
+    },
+    "close": {
+      "km": "បិទ",
+      "en": "Close"
+    },
+    "continue": {
+      "km": "បន្ត",
+      "en": "Continue"
+    },
+    "delete": {
+      "km": "លុប",
+      "en": "Delete"
+    },
+    "done": {
+      "km": "រួចរាល់",
+      "en": "Done"
+    },
+    "edit": {
+      "km": "កែសម្រួល",
+      "en": "Edit"
+    },
+    "ok": {
+      "km": "យល់ព្រម",
+      "en": "OK"
+    },
+    "optional": {
+      "km": "ស្រេចចិត្ត",
+      "en": "Optional"
+    },
+    "retry": {
+      "km": "ព្យាយាមម្ដងទៀត",
+      "en": "Try again"
+    },
+    "save": {
+      "km": "រក្សាទុក",
+      "en": "Save"
+    },
+    "seeAll": {
+      "km": "មើលទាំងអស់",
+      "en": "See all"
+    },
+    "share": {
+      "km": "ចែករំលែក",
+      "en": "Share"
+    },
+    "undo": {
+      "km": "មិនធ្វើវិញ",
+      "en": "Undo"
+    }
+  },
+  "nav": {
+    "activity": {
+      "km": "ប្រវត្តិ",
+      "en": "Activity"
+    },
+    "home": {
+      "km": "ទំព័រដើម",
+      "en": "Home"
+    },
+    "jars": {
+      "km": "ពាង",
+      "en": "Jars"
+    },
+    "profile": {
+      "km": "គណនី",
+      "en": "Profile"
+    }
+  },
+  "onboarding": {
+    "cta": {
+      "getStarted": {
+        "km": "ចាប់ផ្ដើម",
+        "en": "Get Started"
+      },
+      "login": {
+        "km": "មានគណនីរួចហើយ? ចូលគណនី",
+        "en": "Already have an account? Log in"
+      }
+    },
+    "languageLabel": {
+      "km": "ភាសា",
+      "en": "Language"
+    },
+    "legal": {
+      "km": "ការបន្ត មានន័យថាអ្នកយល់ព្រមលើ {terms} និង {privacy}",
+      "en": "By continuing, you agree to the {terms} and {privacy}"
+    },
+    "privacyLink": {
+      "km": "គោលការណ៍ឯកជនភាព",
+      "en": "Privacy Policy"
+    },
+    "slide1": {
+      "body": {
+        "km": "តាមដានប្រាក់សន្សំ ទាំងដុល្លារ និងរៀល នៅកន្លែងតែមួយ។",
+        "en": "Track your savings in dollars and riel, all in one place."
+      },
+      "title": {
+        "km": "ញាត់បន្តិចៗ ក្លាយជាច្រើន",
+        "en": "Tuck a little, grow a lot"
+      }
+    },
+    "slide2": {
+      "body": {
+        "km": "បង្កើតគោលដៅ ដូចជាថ្លៃសិក្សា ដំណើរកម្សាន្ត ឬកុំព្យូទ័រថ្មី។",
+        "en": "Set goals for tuition, a trip, or a new laptop."
+      },
+      "title": {
+        "km": "ពាងមួយ សម្រាប់ក្តីស្រមៃមួយ",
+        "en": "A jar for every dream"
+      }
+    },
+    "slide3": {
+      "body": {
+        "km": "សន្សំជាប់ៗគ្នា ហើយដោះសោស្លាកសញ្ញាពីកូនជ្រូក។",
+        "en": "Keep your streak alive and unlock badges with Kon Jruk."
+      },
+      "title": {
+        "km": "សន្សំរាល់ថ្ងៃ ទទួលរង្វាន់",
+        "en": "Save daily, earn rewards"
+      }
+    },
+    "termsLink": {
+      "km": "លក្ខខណ្ឌប្រើប្រាស់",
+      "en": "Terms of Use"
+    },
+    "skip": {
+      "km": "រំលង",
+      "en": "Skip"
+    },
+    "next": {
+      "km": "បន្ទាប់",
+      "en": "Next"
+    }
+  },
+  "pin": {
+    "a11y": {
+      "backspace": {
+        "km": "លុប",
+        "en": "Delete"
+      },
+      "cellsFilled": {
+        "km": "បានបញ្ចូល {n} ក្នុងចំណោម ៤",
+        "en": "{n} of 4 digits entered"
+      }
+    },
+    "biometric": {
+      "key": {
+        "km": "ស្កេន",
+        "en": "Scan"
+      },
+      "prompt": {
+        "km": "ដោះសោដោយស្នាមម្រាមដៃ ឬផ្ទៃមុខ",
+        "en": "Unlock with fingerprint or face"
+      }
+    },
+    "confirm": {
+      "subtitle": {
+        "km": "ដើម្បីប្រាកដថាត្រឹមត្រូវ",
+        "en": "Just to make sure it matches"
+      },
+      "title": {
+        "km": "បញ្ចូលលេខ PIN ម្ដងទៀត",
+        "en": "Re-enter your PIN"
+      }
+    },
+    "create": {
+      "subtitle": {
+        "km": "ប្រើលេខនេះ ដើម្បីបើកកូនជ្រូករបស់អ្នក",
+        "en": "You'll use it to open your piggy bank"
+      },
+      "title": {
+        "km": "បង្កើតលេខ PIN ៤ ខ្ទង់",
+        "en": "Create a 4-digit PIN"
+      }
+    },
+    "error": {
+      "lockout": {
+        "km": "ព្យាយាមច្រើនដងពេក។ សូមរង់ចាំ {s} វិនាទី",
+        "en": "Too many tries. Wait {s} seconds."
+      },
+      "mismatch": {
+        "km": "លេខ PIN មិនដូចគ្នាទេ។ សូមសាកម្ដងទៀត",
+        "en": "PINs don't match. Please try again."
+      },
+      "wrong": {
+        "km": "លេខ PIN មិនត្រឹមត្រូវ។ នៅសល់ {n} ដងទៀត",
+        "en": "Incorrect PIN. {n} tries left."
+      }
+    },
+    "forgot": {
+      "cta": {
+        "km": "ផ្ញើលេខកូដ",
+        "en": "Send code"
+      },
+      "link": {
+        "km": "ភ្លេចលេខ PIN?",
+        "en": "Forgot PIN?"
+      },
+      "sheetBody": {
+        "km": "យើងនឹងផ្ញើលេខកូដ ៦ ខ្ទង់ ទៅលេខទូរស័ព្ទរបស់អ្នក។",
+        "en": "We'll send a 6-digit code to your phone number."
+      },
+      "sheetTitle": {
+        "km": "កំណត់លេខ PIN ឡើងវិញ",
+        "en": "Reset your PIN"
+      }
+    },
+    "unlock": {
+      "subtitle": {
+        "km": "ដើម្បីបើកកូនជ្រូករបស់អ្នក",
+        "en": "to unlock your piggy bank"
+      },
+      "title": {
+        "km": "បញ្ចូលលេខ PIN របស់អ្នក",
+        "en": "Enter your PIN"
+      },
+      "hello": {
+        "km": "សួស្ដី ដារ៉ា!",
+        "en": "Welcome back, Dara!"
+      }
+    }
+  },
+  "home": {
+    "balance": {
+      "hide": {
+        "km": "លាក់ចំនួនទឹកប្រាក់",
+        "en": "Hide amounts"
+      },
+      "label": {
+        "km": "ប្រាក់សន្សំសរុប",
+        "en": "Total savings"
+      },
+      "rate": {
+        "km": "$1 ≈ {rate} ៛",
+        "en": "$1 ≈ {rate} ៛"
+      },
+      "rateHint": {
+        "km": "អត្រាប្ដូរប្រាក់ ដែលអ្នកកំណត់ក្នុងការកំណត់",
+        "en": "The exchange rate you set in Settings"
+      },
+      "show": {
+        "km": "បង្ហាញចំនួនទឹកប្រាក់",
+        "en": "Show amounts"
+      }
+    },
+    "budget": {
+      "left": {
+        "km": "នៅសល់ {amount}",
+        "en": "{amount} left"
+      },
+      "near": {
+        "km": "ជិតដល់ថវិកាហើយ",
+        "en": "Almost at your limit"
+      },
+      "over": {
+        "km": "លើសថវិកា {amount}",
+        "en": "Over by {amount}"
+      },
+      "spentOf": {
+        "km": "បានចាយ {spent} ក្នុងចំណោម {total}",
+        "en": "{spent} of {total} spent"
+      },
+      "title": {
+        "km": "ថវិកាប្រចាំខែ",
+        "en": "Monthly budget"
+      },
+      "ofSample": {
+        "km": "ក្នុងចំណោម $300",
+        "en": "of $300"
+      }
+    },
+    "cta": {
+      "nhort": {
+        "km": "ញាត់",
+        "en": "Nhort"
+      },
+      "spend": {
+        "km": "ចំណាយ",
+        "en": "Spend"
+      }
+    },
+    "greeting": {
+      "km": "សួស្ដី {name}!",
+      "en": "Hi, {name}!"
+    },
+    "greetingSub": {
+      "km": "ថ្ងៃនេះ ញាត់បានហើយឬនៅ?",
+      "en": "Tucked anything in today?"
+    },
+    "jars": {
+      "new": {
+        "km": "ពាងថ្មី",
+        "en": "New jar"
+      },
+      "seeAll": {
+        "km": "មើលទាំងអស់",
+        "en": "See all"
+      },
+      "title": {
+        "km": "ពាងសន្សំ",
+        "en": "Goal Jars"
+      }
+    },
+    "streakChip": {
+      "km": "{n} ថ្ងៃ",
+      "en": "{n}-day streak"
+    }
+  },
+  "jarDetail": {
+    "cta": {
+      "celebrate": {
+        "km": "ទទួលស្លាកសញ្ញា",
+        "en": "Claim your badge"
+      },
+      "tuckIn": {
+        "km": "ញាត់ចូល",
+        "en": "Tuck in"
+      },
+      "withdraw": {
+        "km": "ដកចេញ",
+        "en": "Withdraw"
+      }
+    },
+    "deadline": {
+      "km": "គោលដៅ៖ {date}",
+      "en": "Target: {date}"
+    },
+    "history": {
+      "in": {
+        "km": "ញាត់ចូល",
+        "en": "Tucked in"
+      },
+      "out": {
+        "km": "ដកចេញ",
+        "en": "Withdrawn"
+      },
+      "title": {
+        "km": "ប្រវត្តិពាង",
+        "en": "Jar history"
+      }
+    },
+    "menu": {
+      "archive": {
+        "km": "ទុកក្នុងបណ្ណសារ",
+        "en": "Archive"
+      },
+      "delete": {
+        "km": "លុបពាង",
+        "en": "Delete jar"
+      },
+      "edit": {
+        "km": "កែសម្រួលពាង",
+        "en": "Edit jar"
+      },
+      "pin": {
+        "km": "ខ្ទាស់នៅទំព័រដើម",
+        "en": "Pin to Home"
+      }
+    },
+    "mood": {
+      "done": {
+        "km": "ពាងពេញហើយ! អ្នកពិតជាពូកែមែន!",
+        "en": "Jar full! You did it!"
+      },
+      "empty": {
+        "km": "ពោះខ្ញុំនៅទទេ... ញាត់កាក់ដំបូងបានទេ?",
+        "en": "My tummy's empty... tuck in the first coin?"
+      },
+      "near": {
+        "km": "ជិតដល់ហើយ! បន្តិចទៀតប៉ុណ្ណោះ!",
+        "en": "So close! Just a little more!"
+      },
+      "steady": {
+        "km": "ល្អណាស់! យើងកំពុងធំឡើងបន្តិចម្ដងៗ។",
+        "en": "Nice! We're growing bit by bit."
+      }
+    },
+    "ofTarget": {
+      "km": "ក្នុងចំណោមគោលដៅ {target}",
+      "en": "of {target} goal"
+    },
+    "pace": {
+      "km": "ញាត់ {amount} ក្នុងមួយសប្ដាហ៍ ដើម្បីទាន់ពេល",
+      "en": "Tuck {amount}/week to stay on time"
+    },
+    "tip": {
+      "km": "ញាត់ចំនួនតូចៗ ជារៀងរាល់ថ្ងៃ ងាយជាងញាត់ច្រើនម្ដង។",
+      "en": "Small daily tucks are easier than one big one."
+    },
+    "toGo": {
+      "km": "នៅខ្វះ {amount} ទៀត",
+      "en": "{amount} to go"
+    },
+    "toGoSample": {
+      "km": "នៅខ្វះ $160",
+      "en": "$160 to go"
+    },
+    "paceSample": {
+      "km": "$10 / សប្ដាហ៍",
+      "en": "$10 / week"
+    },
+    "deadlineSample": {
+      "km": "គោលដៅ 30 មីនា",
+      "en": "Target Mar 30"
+    }
+  },
+  "quickTuck": {
+    "amountLabel": {
+      "km": "ចំនួនទឹកប្រាក់",
+      "en": "Amount"
+    },
+    "budgetAfter": {
+      "km": "ក្រោយចំណាយនេះ៖ នៅសល់ {amount}",
+      "en": "After this: {amount} left"
+    },
+    "categoryLabel": {
+      "km": "ចាយលើអ្វី?",
+      "en": "What was it for?"
+    },
+    "cta": {
+      "saveNhort": {
+        "km": "ញាត់ចូលពាង",
+        "en": "Tuck it in"
+      },
+      "saveSpend": {
+        "km": "រក្សាទុកការចំណាយ",
+        "en": "Save expense"
+      },
+      "saveWithdraw": {
+        "km": "ដកប្រាក់",
+        "en": "Withdraw"
+      }
+    },
+    "dateLabel": {
+      "km": "កាលបរិច្ឆេទ",
+      "en": "Date"
+    },
+    "jarLabel": {
+      "km": "ញាត់ចូលពាងណា?",
+      "en": "Which jar?"
+    },
+    "mode": {
+      "nhort": {
+        "km": "ញាត់",
+        "en": "Nhort"
+      },
+      "spend": {
+        "km": "ចំណាយ",
+        "en": "Spend"
+      },
+      "withdraw": {
+        "km": "ដកចេញពីពាង",
+        "en": "Withdraw from jar"
+      }
+    },
+    "newJar": {
+      "km": "ពាងថ្មី",
+      "en": "New jar"
+    },
+    "noteLabel": {
+      "km": "កំណត់ចំណាំ (ស្រេចចិត្ត)",
+      "en": "Note (optional)"
+    },
+    "notePlaceholder": {
+      "km": "ឧ. កាហ្វេជាមួយមិត្តភក្តិ",
+      "en": "e.g. Coffee with friends"
+    },
+    "timeLabel": {
+      "km": "ម៉ោង",
+      "en": "Time"
+    },
+    "title": {
+      "km": "កត់ត្រាថ្មី",
+      "en": "New entry"
+    },
+    "budgetAfterSample": {
+      "km": "ក្រោយចំណាយនេះ៖ នៅសល់ $27",
+      "en": "After this: $27 left"
+    }
+  },
+  "activity": {
+    "filter": {
+      "all": {
+        "km": "ទាំងអស់",
+        "en": "All"
+      },
+      "category": {
+        "km": "ប្រភេទ",
+        "en": "Category"
+      },
+      "jar": {
+        "km": "ពាង",
+        "en": "Jar"
+      },
+      "nhort": {
+        "km": "ញាត់",
+        "en": "Nhort"
+      },
+      "spend": {
+        "km": "ចំណាយ",
+        "en": "Spend"
+      }
+    },
+    "group": {
+      "earlier": {
+        "km": "មុននេះ",
+        "en": "Earlier"
+      },
+      "today": {
+        "km": "ថ្ងៃនេះ",
+        "en": "Today"
+      },
+      "yesterday": {
+        "km": "ម្សិលមិញ",
+        "en": "Yesterday"
+      }
+    },
+    "noResults": {
+      "km": "រកមិនឃើញទេ។ សាកប្ដូរតម្រងមើល។",
+      "en": "Nothing found. Try changing the filters."
+    },
+    "range": {
+      "custom": {
+        "km": "ជ្រើសរើសខ្លួនឯង",
+        "en": "Custom range"
+      },
+      "lastMonth": {
+        "km": "ខែមុន",
+        "en": "Last month"
+      },
+      "month": {
+        "km": "ខែនេះ",
+        "en": "This month"
+      },
+      "week": {
+        "km": "សប្ដាហ៍នេះ",
+        "en": "This week"
+      }
+    },
+    "searchPlaceholder": {
+      "km": "ស្វែងរកកំណត់ចំណាំ ឬចំនួនទឹកប្រាក់",
+      "en": "Search notes or amounts"
+    },
+    "summary": {
+      "in": {
+        "km": "ញាត់ចូល",
+        "en": "Tucked in"
+      },
+      "out": {
+        "km": "ចំណាយ",
+        "en": "Spent"
+      }
+    },
+    "title": {
+      "km": "ប្រវត្តិ",
+      "en": "Activity"
+    }
+  },
+  "streaks": {
+    "badge": {
+      "locked": {
+        "km": "មិនទាន់ដោះសោ",
+        "en": "Locked"
+      }
+    },
+    "best": {
+      "km": "កំណត់ត្រាល្អបំផុត៖ {n} ថ្ងៃ",
+      "en": "Best: {n} days"
+    },
+    "celebrate": {
+      "title": {
+        "km": "អបអរសាទរ! អ្នកទទួលបានស្លាកសញ្ញាថ្មី",
+        "en": "Woohoo! You earned a new badge"
+      }
+    },
+    "challenge": {
+      "first100": {
+        "body": {
+          "km": "ប្រាក់សន្សំសរុបដល់ $100",
+          "en": "Reach $100 in total savings"
+        },
+        "title": {
+          "km": "ញាត់បាន $100 ដំបូង",
+          "en": "Your first $100"
+        }
+      },
+      "newYear": {
+        "body": {
+          "km": "សន្សំសម្រាប់ចូលឆ្នាំ មុនខែមេសា",
+          "en": "Save for New Year before April"
+        },
+        "title": {
+          "km": "ពាងចូលឆ្នាំខ្មែរ",
+          "en": "Khmer New Year jar"
+        }
+      },
+      "noCoffee": {
+        "body": {
+          "km": "ញាត់លុយកាហ្វេចូលពាងវិញ",
+          "en": "Tuck your coffee money into a jar instead"
+        },
+        "title": {
+          "km": "មួយសប្ដាហ៍ គ្មានកាហ្វេទិញក្រៅ",
+          "en": "No-takeaway-coffee week"
+        }
+      },
+      "streak7": {
+        "body": {
+          "km": "ញាត់យ៉ាងតិច 1,000៛ ជារៀងរាល់ថ្ងៃ",
+          "en": "Tuck at least 1,000៛ every day"
+        },
+        "title": {
+          "km": "សន្សំជាប់គ្នា ៧ ថ្ងៃ",
+          "en": "7-day Nhort streak"
+        }
+      }
+    },
+    "claimed": {
+      "km": "បានទទួលហើយ",
+      "en": "Claimed"
+    },
+    "current": {
+      "km": "ថ្ងៃសន្សំជាប់គ្នា",
+      "en": "days in a row"
+    },
+    "daysToGo": {
+      "km": "នៅ {n} ថ្ងៃទៀត ដើម្បីបានស្លាកសញ្ញា “{badge}”",
+      "en": "{n} more days to earn “{badge}”"
+    },
+    "expired": {
+      "km": "ផុតកំណត់",
+      "en": "Expired"
+    },
+    "info": {
+      "body": {
+        "km": "ញាត់ចំនួនណាក៏បាន យ៉ាងហោចណាស់ម្ដងក្នុងមួយថ្ងៃ។ យើងអនុញ្ញាតឱ្យសម្រាក ១ ថ្ងៃក្នុងមួយសប្ដាហ៍។",
+        "en": "Tuck any amount at least once a day. You get 1 rest day each week."
+      },
+      "title": {
+        "km": "ការសន្សំជាប់គ្នា ដំណើរការយ៉ាងដូចម្ដេច?",
+        "en": "How do streaks work?"
+      }
+    },
+    "nextMilestone": {
+      "km": "គោលដៅបន្ទាប់",
+      "en": "Next milestone"
+    },
+    "progress": {
+      "km": "{done}/{total} ថ្ងៃ",
+      "en": "{done}/{total} days"
+    },
+    "restDay": {
+      "km": "ថ្ងៃសម្រាក ១ ថ្ងៃក្នុងមួយសប្ដាហ៍ មិនបាត់ការសន្សំជាប់គ្នាទេ",
+      "en": "1 rest day a week won't break your streak"
+    },
+    "tab": {
+      "badges": {
+        "km": "ស្លាកសញ្ញា",
+        "en": "Badges"
+      },
+      "challenges": {
+        "km": "បេសកកម្ម",
+        "en": "Challenges"
+      }
+    },
+    "title": {
+      "km": "ស្លាកសញ្ញា និងរង្វាន់",
+      "en": "Streaks & Rewards"
+    },
+    "days": {
+      "km": "ថ្ងៃ",
+      "en": "days"
+    },
+    "tier": {
+      "label": {
+        "km": "កម្រិតរបស់អ្នក",
+        "en": "Your tier"
+      },
+      "name": {
+        "km": "អ្នកសន្សំប្រាក់",
+        "en": "Silver Saver"
+      },
+      "next": {
+        "km": "🥇 មាស",
+        "en": "🥇 Gold"
+      }
+    },
+    "daysToGoSample": {
+      "km": "នៅ 18 ថ្ងៃទៀត ដើម្បីឡើងកម្រិតមាស",
+      "en": "18 more days to reach Gold"
+    },
+    "readyToClaim": {
+      "km": "រួចរាល់! ទទួលរង្វាន់បាន",
+      "en": "Done! Ready to claim"
+    }
+  },
+  "empty": {
+    "budgetHit": {
+      "body": {
+        "km": "មិនអីទេ។ មកមើលថាលុយទៅណាខ្លះ ហើយកែតម្រូវសម្រាប់ខែក្រោយ។",
+        "en": "It's okay. Let's see where it went and adjust for next month."
+      },
+      "cta": {
+        "km": "មើលការចំណាយ",
+        "en": "Review spending"
+      },
+      "title": {
+        "km": "អូយ! ថវិកាខែនេះអស់ហើយ",
+        "en": "Whoa! This month's budget is used up"
+      }
+    },
+    "error": {
+      "body": {
+        "km": "កូនជ្រូកកំពុងរៀបចំឡើងវិញ។ សូមសាកម្ដងទៀតបន្តិចទៀត។",
+        "en": "Kon Jruk is tidying up. Please try again in a moment."
+      },
+      "cta": {
+        "km": "ព្យាយាមម្ដងទៀត",
+        "en": "Try again"
+      },
+      "title": {
+        "km": "មានបញ្ហាបន្តិចហើយ",
+        "en": "Something went wrong"
+      }
+    },
+    "idea": {
+      "emergency": {
+        "km": "ប្រាក់បម្រុង",
+        "en": "Emergency fund"
+      },
+      "trip": {
+        "km": "ដើរលេងខេត្ត",
+        "en": "Province trip"
+      },
+      "tuition": {
+        "km": "ថ្លៃសិក្សា",
+        "en": "Tuition"
+      }
+    },
+    "noActivity": {
+      "body": {
+        "km": "ការញាត់ និងការចំណាយរបស់អ្នក នឹងបង្ហាញនៅទីនេះ។",
+        "en": "Your tucks and spends will show up here."
+      },
+      "cta": {
+        "km": "ញាត់លើកដំបូង",
+        "en": "Make your first tuck"
+      },
+      "title": {
+        "km": "មិនទាន់មានប្រវត្តិនៅឡើយ",
+        "en": "No activity yet"
+      }
+    },
+    "noJars": {
+      "body": {
+        "km": "បង្កើតពាងដំបូងរបស់អ្នក សម្រាប់ក្តីស្រមៃមួយ ហើយយើងនឹងសន្សំជាមួយគ្នា។",
+        "en": "Create your first jar for one dream, and we'll save toward it together."
+      },
+      "cta": {
+        "km": "បង្កើតពាងដំបូង",
+        "en": "Create my first jar"
+      },
+      "ideas": {
+        "km": "គំនិតល្អៗ៖",
+        "en": "Need ideas?"
+      },
+      "title": {
+        "km": "អូ៎! ខ្ញុំមិនទាន់មានពាងសោះ",
+        "en": "Oops! No jars yet"
+      }
+    },
+    "offline": {
+      "body": {
+        "km": "ការញាត់របស់អ្នកត្រូវបានរក្សាទុកក្នុងទូរស័ព្ទ ហើយនឹងធ្វើសមកាលកម្មពេលភ្ជាប់វិញ។",
+        "en": "Your tucks are saved on this phone and will sync when you're back online."
+      },
+      "cta": {
+        "km": "ព្យាយាមម្ដងទៀត",
+        "en": "Try again"
+      },
+      "title": {
+        "km": "គ្មានអ៊ីនធឺណិត",
+        "en": "You're offline"
+      }
+    },
+    "zeroJar": {
+      "body": {
+        "km": "សូម្បីតែ 500 ៛ ក៏ជាការចាប់ផ្ដើមដ៏ល្អដែរ។",
+        "en": "Even 500 ៛ is a great start."
+      },
+      "cta": {
+        "km": "ញាត់កាក់ដំបូង",
+        "en": "Tuck in the first coin"
+      },
+      "title": {
+        "km": "ពោះខ្ញុំនៅទទេ...",
+        "en": "My tummy's still empty..."
+      }
+    }
+  },
+  "settings": {
+    "biometric": {
+      "km": "ស្កេនមុខ / ស្នាមម្រាមដៃ",
+      "en": "Face ID / fingerprint"
+    },
+    "biometricUnavailable": {
+      "km": "ទូរស័ព្ទនេះមិនគាំទ្រមុខងារនេះទេ",
+      "en": "Not available on this phone"
+    },
+    "budget": {
+      "km": "ថវិកាប្រចាំខែ",
+      "en": "Monthly budget"
+    },
+    "changePin": {
+      "km": "ប្ដូរលេខ PIN",
+      "en": "Change PIN"
+    },
+    "currency": {
+      "km": "រូបិយប័ណ្ណចម្បង",
+      "en": "Main currency"
+    },
+    "faq": {
+      "km": "សំណួរដែលសួរញឹកញាប់",
+      "en": "FAQ"
+    },
+    "feedback": {
+      "km": "ផ្ញើមតិកែលម្អ",
+      "en": "Send feedback"
+    },
+    "group": {
+      "app": {
+        "km": "កម្មវិធី",
+        "en": "App"
+      },
+      "money": {
+        "km": "លុយ និងរូបិយប័ណ្ណ",
+        "en": "Money & currency"
+      },
+      "security": {
+        "km": "សុវត្ថិភាព",
+        "en": "Security"
+      },
+      "support": {
+        "km": "ជំនួយ",
+        "en": "Support"
+      }
+    },
+    "hideBalance": {
+      "km": "លាក់ចំនួនទឹកប្រាក់ ពេលបើកកម្មវិធី",
+      "en": "Hide amounts when opening the app"
+    },
+    "language": {
+      "km": "ភាសា",
+      "en": "Language"
+    },
+    "logout": {
+      "km": "ចាកចេញពីគណនី",
+      "en": "Log out"
+    },
+    "notifications": {
+      "km": "ទទួលការជូនដំណឹង",
+      "en": "Notifications"
+    },
+    "notificationsDenied": {
+      "km": "ការជូនដំណឹងត្រូវបានបិទក្នុងការកំណត់ទូរស័ព្ទ",
+      "en": "Notifications are off in your phone settings"
+    },
+    "notificationsHint": {
+      "km": "រំលឹកឱ្យញាត់ និងព័ត៌មានថវិកា",
+      "en": "Tuck reminders and budget alerts"
+    },
+    "openPhoneSettings": {
+      "km": "បើកការកំណត់ទូរស័ព្ទ",
+      "en": "Open phone settings"
+    },
+    "perMonth": {
+      "km": "{amount} / ខែ",
+      "en": "{amount} / month"
+    },
+    "privacy": {
+      "km": "គោលការណ៍ឯកជនភាព",
+      "en": "Privacy Policy"
+    },
+    "rate": {
+      "km": "អត្រាប្ដូរប្រាក់",
+      "en": "Exchange rate"
+    },
+    "rateHint": {
+      "km": "$1 ស្មើនឹងប៉ុន្មានរៀល? យើងប្រើតម្លៃនេះ ដើម្បីបង្ហាញចំនួនប្រហាក់ប្រហែល។",
+      "en": "How many riel is $1? We use this to show approximate amounts."
+    },
+    "terms": {
+      "km": "លក្ខខណ្ឌប្រើប្រាស់",
+      "en": "Terms of Use"
+    },
+    "title": {
+      "km": "ការកំណត់",
+      "en": "Settings"
+    },
+    "version": {
+      "km": "កំណែ {version}",
+      "en": "Version {version}"
+    },
+    "langValue": {
+      "km": "ខ្មែរ",
+      "en": "English"
+    },
+    "currencyValue": {
+      "km": "$ ដុល្លារ",
+      "en": "$ USD"
+    },
+    "budgetValue": {
+      "km": "$300",
+      "en": "$300"
+    },
+    "versionSample": {
+      "km": "កំណែ 1.0.0",
+      "en": "Version 1.0.0"
+    }
+  },
+  "feedback": {
+    "commentLabel": {
+      "km": "មតិរបស់អ្នក",
+      "en": "Your comments"
+    },
+    "commentPlaceholder": {
+      "km": "សរសេរនៅទីនេះ...",
+      "en": "Write here..."
+    },
+    "cta": {
+      "submit": {
+        "km": "ផ្ញើមតិ",
+        "en": "Submit feedback"
+      }
+    },
+    "dateLabel": {
+      "km": "ថ្ងៃណា?",
+      "en": "When?"
+    },
+    "lowRatingHelper": {
+      "km": "សុំទោសដែលវាមិនល្អ។ ប្រាប់យើងបន្តិចបានទេ?",
+      "en": "Sorry it wasn't great. Mind telling us a bit more?"
+    },
+    "photo": {
+      "add": {
+        "km": "បន្ថែមរូបភាព",
+        "en": "Add photo"
+      },
+      "camera": {
+        "km": "ថតរូប",
+        "en": "Take photo"
+      },
+      "gallery": {
+        "km": "ជ្រើសពីវិចិត្រសាល",
+        "en": "Choose from gallery"
+      },
+      "remove": {
+        "km": "ដករូបភាពចេញ",
+        "en": "Remove photo"
+      }
+    },
+    "photosLabel": {
+      "km": "ភ្ជាប់រូបភាព",
+      "en": "Attach photos"
+    },
+    "photosLimit": {
+      "km": "អតិបរមា ៣ រូប",
+      "en": "Up to 3 photos"
+    },
+    "rating": {
+      "1": {
+        "km": "មិនពេញចិត្តសោះ",
+        "en": "Not for me"
+      },
+      "2": {
+        "km": "គួរកែលម្អ",
+        "en": "Needs work"
+      },
+      "3": {
+        "km": "មធ្យម",
+        "en": "It's okay"
+      },
+      "4": {
+        "km": "ល្អ",
+        "en": "Good"
+      },
+      "5": {
+        "km": "ពេញចិត្តខ្លាំង!",
+        "en": "Love it!"
+      }
+    },
+    "ratingPrompt": {
+      "km": "តើអ្នកពេញចិត្តនឹងញាត់កូនជ្រូកប៉ុណ្ណា?",
+      "en": "How do you like Nhort KonJruk?"
+    },
+    "subtitle": {
+      "km": "ជួយកូនជ្រូកឱ្យកាន់តែប្រសើរ",
+      "en": "Help make Kon Jruk better"
+    },
+    "success": {
+      "body": {
+        "km": "កូនជ្រូកបានទទួលមតិរបស់អ្នកហើយ។ យើងអានរាល់សារ។",
+        "en": "Kon Jruk got your feedback. We read every message."
+      },
+      "title": {
+        "km": "អរគុណច្រើន!",
+        "en": "Thank you so much!"
+      }
+    },
+    "timeLabel": {
+      "km": "ម៉ោង",
+      "en": "Time"
+    },
+    "title": {
+      "km": "ផ្ញើមតិកែលម្អ",
+      "en": "Send feedback"
+    },
+    "topic": {
+      "bug": {
+        "km": "មានអ្វីមួយខូច",
+        "en": "Something's broken"
+      },
+      "design": {
+        "km": "ការរចនា និងភាពងាយស្រួល",
+        "en": "Design & ease of use"
+      },
+      "idea": {
+        "km": "គំនិត ឬមុខងារថ្មី",
+        "en": "Idea or new feature"
+      },
+      "language": {
+        "km": "អក្សរខ្មែរ ឬការបកប្រែ",
+        "en": "Khmer text or translation"
+      },
+      "numbers": {
+        "km": "លេខ ឬចំនួនទឹកប្រាក់មិនត្រូវ",
+        "en": "Numbers look wrong"
+      },
+      "other": {
+        "km": "ផ្សេងៗ",
+        "en": "Other"
+      },
+      "bugShort": {
+        "km": "មានអ្វីខូច",
+        "en": "Bug"
+      },
+      "ideaShort": {
+        "km": "គំនិតថ្មី",
+        "en": "Idea"
+      },
+      "numbersShort": {
+        "km": "លេខមិនត្រូវ",
+        "en": "Numbers"
+      },
+      "languageShort": {
+        "km": "អក្សរខ្មែរ",
+        "en": "Khmer text"
+      },
+      "designShort": {
+        "km": "ការរចនា",
+        "en": "Design"
+      }
+    },
+    "topicLabel": {
+      "km": "ប្រធានបទ",
+      "en": "Topic"
+    },
+    "topicPlaceholder": {
+      "km": "ជ្រើសរើសប្រធានបទ",
+      "en": "Choose a topic"
+    }
+  },
+  "categories": {
+    "bills": {
+      "km": "វិក្កយបត្រ",
+      "en": "Bills"
+    },
+    "coffee": {
+      "km": "កាហ្វេ និងភេសជ្ជៈ",
+      "en": "Coffee & drinks"
+    },
+    "family": {
+      "km": "គ្រួសារ",
+      "en": "Family"
+    },
+    "food": {
+      "km": "អាហារ",
+      "en": "Food"
+    },
+    "fun": {
+      "km": "កម្សាន្ត",
+      "en": "Fun"
+    },
+    "health": {
+      "km": "សុខភាព",
+      "en": "Health"
+    },
+    "other": {
+      "km": "ផ្សេងៗ",
+      "en": "Other"
+    },
+    "shopping": {
+      "km": "ទិញឥវ៉ាន់",
+      "en": "Shopping"
+    },
+    "study": {
+      "km": "ការសិក្សា",
+      "en": "Study"
+    },
+    "topup": {
+      "km": "កាតទូរស័ព្ទ",
+      "en": "Phone top-up"
+    },
+    "transport": {
+      "km": "ការធ្វើដំណើរ",
+      "en": "Transport"
+    },
+    "foodShort": {
+      "km": "អាហារ",
+      "en": "Food"
+    },
+    "coffeeShort": {
+      "km": "កាហ្វេ",
+      "en": "Coffee"
+    },
+    "transportShort": {
+      "km": "ធ្វើដំណើរ",
+      "en": "Transport"
+    },
+    "topupShort": {
+      "km": "កាតទូរស័ព្ទ",
+      "en": "Top-up"
+    },
+    "studyShort": {
+      "km": "សិក្សា",
+      "en": "Study"
+    },
+    "shoppingShort": {
+      "km": "ទិញឥវ៉ាន់",
+      "en": "Shopping"
+    }
+  },
+  "picker": {
+    "am": {
+      "km": "ព្រឹក",
+      "en": "AM"
+    },
+    "months": {
+      "km": [
+        "មករា",
+        "កុម្ភៈ",
+        "មីនា",
+        "មេសា",
+        "ឧសភា",
+        "មិថុនា",
+        "កក្កដា",
+        "សីហា",
+        "កញ្ញា",
+        "តុលា",
+        "វិច្ឆិកា",
+        "ធ្នូ"
+      ],
+      "en": [
+        "January",
+        "February",
+        "March",
+        "April",
+        "May",
+        "June",
+        "July",
+        "August",
+        "September",
+        "October",
+        "November",
+        "December"
+      ]
+    },
+    "pm": {
+      "km": "ល្ងាច",
+      "en": "PM"
+    },
+    "selectDate": {
+      "km": "ជ្រើសរើសកាលបរិច្ឆេទ",
+      "en": "Select date"
+    },
+    "selectTime": {
+      "km": "ជ្រើសរើសម៉ោង",
+      "en": "Select time"
+    },
+    "today": {
+      "km": "ថ្ងៃនេះ",
+      "en": "Today"
+    },
+    "typeTime": {
+      "km": "វាយបញ្ចូលម៉ោង",
+      "en": "Type the time"
+    },
+    "weekdays": {
+      "km": [
+        "អា",
+        "ច",
+        "អ",
+        "ពុ",
+        "ព្រ",
+        "សុ",
+        "ស"
+      ],
+      "en": [
+        "S",
+        "M",
+        "T",
+        "W",
+        "T",
+        "F",
+        "S"
+      ]
+    },
+    "weekdaysLong": {
+      "km": [
+        "អាទិត្យ",
+        "ច័ន្ទ",
+        "អង្គារ",
+        "ពុធ",
+        "ព្រហស្បតិ៍",
+        "សុក្រ",
+        "សៅរ៍"
+      ],
+      "en": [
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ]
+    },
+    "yesterday": {
+      "km": "ម្សិលមិញ",
+      "en": "Yesterday"
+    },
+    "sample": {
+      "date": {
+        "km": "អាទិត្យ 29 វិច្ឆិកា",
+        "en": "Sun, Nov 29"
+      },
+      "month": {
+        "km": "វិច្ឆិកា 2026",
+        "en": "November 2026"
+      }
+    },
+    "wd": {
+      "0": {
+        "km": "អា",
+        "en": "S"
+      },
+      "1": {
+        "km": "ច",
+        "en": "M"
+      },
+      "2": {
+        "km": "អ",
+        "en": "T"
+      },
+      "3": {
+        "km": "ពុ",
+        "en": "W"
+      },
+      "4": {
+        "km": "ព្រ",
+        "en": "T"
+      },
+      "5": {
+        "km": "សុ",
+        "en": "F"
+      },
+      "6": {
+        "km": "ស",
+        "en": "S"
+      }
+    }
+  },
+  "badge": {
+    "converted": {
+      "km": "បានប្ដូររូបិយប័ណ្ណ",
+      "en": "Converted"
+    },
+    "full": {
+      "km": "ពេញហើយ!",
+      "en": "Full!"
+    },
+    "limited": {
+      "km": "មានកំណត់",
+      "en": "Limited"
+    },
+    "new": {
+      "km": "ថ្មី",
+      "en": "New"
+    },
+    "pendingSync": {
+      "km": "រង់ចាំសមកាលកម្ម",
+      "en": "Waiting to sync"
+    },
+    "percent": {
+      "km": "{n}%",
+      "en": "{n}%"
+    },
+    "streakDay": {
+      "km": "ថ្ងៃទី {n}",
+      "en": "Day {n}"
+    },
+    "xp": {
+      "km": "+{n} ពិន្ទុ",
+      "en": "+{n} XP"
+    },
+    "xp50": {
+      "km": "+50 ពិន្ទុ",
+      "en": "+50 XP"
+    }
+  },
+  "toast": {
+    "budgetNear": {
+      "km": "ប្រយ័ត្នបន្តិច! ថវិកាខែនេះប្រើអស់ {n}% ហើយ",
+      "en": "Heads up! You've used {n}% of this month's budget"
+    },
+    "currencyChanged": {
+      "km": "ឥឡូវបង្ហាញជា {currency} ជាចម្បង",
+      "en": "Now showing {currency} first"
+    },
+    "deleted": {
+      "km": "បានលុបហើយ",
+      "en": "Deleted"
+    },
+    "jarFull": {
+      "km": "ពាង “{jar}” ពេញហើយ! អបអរសាទរ!",
+      "en": "“{jar}” is full! Congratulations!"
+    },
+    "pinChanged": {
+      "km": "បានប្ដូរលេខ PIN ហើយ",
+      "en": "PIN changed"
+    },
+    "saved": {
+      "km": "បានរក្សាទុក",
+      "en": "Saved"
+    },
+    "spent": {
+      "km": "បានកត់ត្រាការចំណាយ {amount}",
+      "en": "Logged {amount} spent"
+    },
+    "streakReset": {
+      "km": "មិនអីទេ! ចាប់ផ្ដើមការសន្សំជាប់គ្នាថ្មីថ្ងៃនេះ",
+      "en": "No worries! Start a fresh streak today"
+    },
+    "tucked": {
+      "km": "ញាត់បាន {amount} ចូលពាង “{jar}” ហើយ!",
+      "en": "Tucked {amount} into “{jar}”!"
+    },
+    "withdrawn": {
+      "km": "បានដក {amount} ពីពាង “{jar}”",
+      "en": "Withdrew {amount} from “{jar}”"
+    }
+  },
+  "confirm": {
+    "deleteJar": {
+      "body": {
+        "km": "ប្រវត្តិទាំងអស់ក្នុងពាងនេះនឹងត្រូវលុប ហើយមិនអាចយកមកវិញបានទេ។",
+        "en": "All of this jar's history will be deleted and can't be recovered."
+      },
+      "confirm": {
+        "km": "លុបពាង",
+        "en": "Delete jar"
+      },
+      "title": {
+        "km": "លុបពាង “{jar}”?",
+        "en": "Delete “{jar}”?"
+      }
+    },
+    "discard": {
+      "body": {
+        "km": "អ្វីដែលអ្នកបានបញ្ចូល នឹងមិនត្រូវបានរក្សាទុកទេ។",
+        "en": "What you've entered won't be saved."
+      },
+      "confirm": {
+        "km": "បោះបង់",
+        "en": "Discard"
+      },
+      "keep": {
+        "km": "បន្តកែ",
+        "en": "Keep editing"
+      },
+      "title": {
+        "km": "បោះបង់ការកែប្រែ?",
+        "en": "Discard changes?"
+      }
+    },
+    "logout": {
+      "body": {
+        "km": "ទិន្នន័យរបស់អ្នកមានសុវត្ថិភាព។ អ្នកនឹងត្រូវការលេខ PIN ពេលចូលវិញ។",
+        "en": "Your data is safe. You'll need your PIN to log back in."
+      },
+      "confirm": {
+        "km": "ចាកចេញ",
+        "en": "Log out"
+      },
+      "title": {
+        "km": "ចាកចេញពីគណនី?",
+        "en": "Log out?"
+      }
+    },
+    "withdraw": {
+      "body": {
+        "km": "{amount} នឹងត្រូវដកចេញពី “{jar}”។ ពាងនឹងនៅសល់ {left}។",
+        "en": "{amount} will come out of “{jar}”. {left} will remain."
+      },
+      "confirm": {
+        "km": "ដកប្រាក់",
+        "en": "Withdraw"
+      },
+      "title": {
+        "km": "ដកប្រាក់ពីពាងនេះ?",
+        "en": "Withdraw from this jar?"
+      }
+    }
+  },
+  "error": {
+    "amountRequired": {
+      "km": "សូមបញ្ចូលចំនួនទឹកប្រាក់",
+      "en": "Please enter an amount"
+    },
+    "amountTooLarge": {
+      "km": "ចំនួននេះធំពេក",
+      "en": "That amount is too large"
+    },
+    "biometricFailed": {
+      "km": "មិនស្គាល់។ សូមប្រើលេខ PIN",
+      "en": "Not recognized. Please use your PIN"
+    },
+    "categoryRequired": {
+      "km": "សូមជ្រើសរើសប្រភេទ",
+      "en": "Please choose a category"
+    },
+    "futureDate": {
+      "km": "មិនអាចជ្រើសថ្ងៃខាងមុខបានទេ",
+      "en": "You can't pick a future date"
+    },
+    "generic": {
+      "km": "មានបញ្ហាបន្តិច។ សូមសាកម្ដងទៀត។",
+      "en": "Something went wrong. Please try again."
+    },
+    "jarRequired": {
+      "km": "សូមជ្រើសរើសពាង",
+      "en": "Please choose a jar"
+    },
+    "network": {
+      "km": "មិនអាចភ្ជាប់បានទេ។ សូមពិនិត្យអ៊ីនធឺណិត ហើយសាកម្ដងទៀត។",
+      "en": "Couldn't connect. Check your internet and try again."
+    },
+    "photoLimit": {
+      "km": "អាចភ្ជាប់បានតែ ៣ រូបប៉ុណ្ណោះ",
+      "en": "You can attach up to 3 photos"
+    },
+    "photoSize": {
+      "km": "រូបភាពធំពេក (អតិបរមា 5 MB)",
+      "en": "Photo is too large (max 5 MB)"
+    },
+    "rateRange": {
+      "km": "សូមបញ្ចូលអត្រារវាង 3,000 និង 6,000 ៛",
+      "en": "Enter a rate between 3,000 and 6,000 ៛"
+    },
+    "withdrawTooMuch": {
+      "km": "ពាងនេះមានត្រឹមតែ {amount} ប៉ុណ្ណោះ",
+      "en": "This jar only has {amount}"
+    }
+  },
+  "notify": {
+    "budgetNear": {
+      "km": "ថវិកាខែនេះនៅសល់ {amount} ទៀត",
+      "en": "{amount} left in this month's budget"
+    },
+    "jarMilestone": {
+      "km": "ពាង “{jar}” ដល់ {n}% ហើយ!",
+      "en": "“{jar}” reached {n}%!"
+    },
+    "streakReminder": {
+      "km": "កូនជ្រូកឃ្លានហើយ! ញាត់បន្តិចថ្ងៃនេះ ដើម្បីរក្សាការសន្សំ {n} ថ្ងៃ",
+      "en": "Kon Jruk is hungry! Tuck a little today to keep your {n}-day streak"
+    }
+  },
+  "mascot": {
+    "alt": {
+      "budgetAlert": {
+        "km": "កូនជ្រូក ភ្ញាក់ផ្អើល លើកទង់ប្រុងប្រយ័ត្ន",
+        "en": "Kon Jruk looking surprised, holding up a caution flag"
+      },
+      "calm": {
+        "km": "កូនជ្រូក អង្គុយញញឹមស្ងប់ស្ងាត់",
+        "en": "Kon Jruk sitting calmly with a gentle smile"
+      },
+      "cheering": {
+        "km": "កូនជ្រូក លោតអបអរ លើកដៃទាំងពីរ",
+        "en": "Kon Jruk jumping and cheering with both arms up"
+      },
+      "heroTucking": {
+        "km": "កូនជ្រូក កំពុងញាត់កាក់ចូលក្បាលដោយរីករាយ",
+        "en": "Kon Jruk happily tucking a coin into its head slot"
+      },
+      "sweatyEmpty": {
+        "km": "កូនជ្រូក បែកញើស មើលរន្ធកាក់ទទេរបស់ខ្លួន",
+        "en": "Kon Jruk, a little sweaty, peeking into its empty coin slot"
+      }
+    },
+    "name": {
+      "km": "កូនជ្រូក",
+      "en": "Kon Jruk"
+    }
+  },
+  "a11y": {
+    "amountKhr": {
+      "km": "{riel} រៀល",
+      "en": "{riel} riel"
+    },
+    "amountUsd": {
+      "km": "{dollars} ដុល្លារ {cents} សេន",
+      "en": "{dollars} dollars {cents} cents"
+    },
+    "progress": {
+      "km": "{n} ភាគរយ",
+      "en": "{n} percent"
+    }
+  },
+  "splash": {
+    "tagline": {
+      "km": "ញាត់បន្តិចៗ ក្លាយជាច្រើន",
+      "en": "Tuck a little, grow a lot"
+    }
+  },
+  "language": {
+    "title": {
+      "km": "ជ្រើសរើសភាសា",
+      "en": "Choose your language"
+    },
+    "subtitle": {
+      "km": "អ្នកអាចប្ដូរបានពេលក្រោយ នៅក្នុងការកំណត់",
+      "en": "You can change this later in Settings"
+    },
+    "khmer": {
+      "km": "ភាសាខ្មែរ",
+      "en": "ភាសាខ្មែរ"
+    },
+    "english": {
+      "km": "English",
+      "en": "English"
+    },
+    "cta": {
+      "km": "បន្ត",
+      "en": "Continue"
+    },
+    "settingsSub": {
+      "km": "ភាសាដែលអ្នកចង់ប្រើក្នុងកម្មវិធី",
+      "en": "The language used across the app"
+    }
+  },
+  "auth": {
+    "phone": {
+      "title": {
+        "km": "ចូលទៅកាន់គណនីរបស់អ្នក",
+        "en": "Log in to your account"
+      },
+      "subtitle": {
+        "km": "បញ្ចូលលេខទូរស័ព្ទ ដើម្បីបន្ត",
+        "en": "Enter your phone number to continue"
+      },
+      "placeholder": {
+        "km": "លេខទូរស័ព្ទរបស់អ្នក",
+        "en": "Your phone number"
+      },
+      "note": {
+        "km": "យើងនឹងផ្ញើលេខកូដផ្ទៀងផ្ទាត់ តាម SMS ឬ Telegram",
+        "en": "We'll send a verification code by SMS or Telegram"
+      },
+      "cta": {
+        "km": "បន្ត",
+        "en": "Continue"
+      }
+    },
+    "otp": {
+      "title": {
+        "km": "បញ្ចូលលេខកូដ",
+        "en": "Enter the code"
+      },
+      "subtitle": {
+        "km": "យើងបានផ្ញើលេខកូដ ៦ ខ្ទង់ ទៅ {phone}",
+        "en": "We sent a 6-digit code to {phone}"
+      },
+      "resendIn": {
+        "km": "ផ្ញើម្ដងទៀតក្នុង {s} វិនាទី",
+        "en": "Resend in {s}s"
+      },
+      "resend": {
+        "km": "ផ្ញើលេខកូដម្ដងទៀត",
+        "en": "Resend code"
+      },
+      "changeNumber": {
+        "km": "ប្ដូរលេខទូរស័ព្ទ",
+        "en": "Change number"
+      },
+      "error": {
+        "km": "លេខកូដមិនត្រឹមត្រូវទេ",
+        "en": "That code isn't right"
+      },
+      "subtitleSample": {
+        "km": "យើងបានផ្ញើលេខកូដ ៦ ខ្ទង់ ទៅ 012 345 678",
+        "en": "We sent a 6-digit code to 012 345 678"
+      },
+      "resendInSample": {
+        "km": "ផ្ញើម្ដងទៀតក្នុង 0:42",
+        "en": "Resend in 0:42"
+      }
+    },
+    "biometric": {
+      "title": {
+        "km": "ចូលបានលឿនជាងមុន",
+        "en": "Unlock faster"
+      },
+      "body": {
+        "km": "ប្រើការស្កេនមុខ ឬស្នាមម្រាមដៃ ជំនួសលេខ PIN។",
+        "en": "Use Face ID or your fingerprint instead of your PIN."
+      },
+      "cardTitle": {
+        "km": "បើកការស្កេនមុខ",
+        "en": "Turn on Face ID"
+      },
+      "cardBody": {
+        "km": "លឿន និងមានសុវត្ថិភាព",
+        "en": "Fast and secure"
+      },
+      "cta": {
+        "km": "បើកឥឡូវនេះ",
+        "en": "Turn on now"
+      },
+      "skip": {
+        "km": "ពេលក្រោយ",
+        "en": "Maybe later"
+      }
+    },
+    "profile": {
+      "title": {
+        "km": "កូនជ្រូកគួរហៅអ្នកថាអ្វី?",
+        "en": "What should Kon Jruk call you?"
+      },
+      "nameLabel": {
+        "km": "ឈ្មោះរបស់អ្នក",
+        "en": "Your name"
+      },
+      "namePlaceholder": {
+        "km": "ឧ. ដារ៉ា",
+        "en": "e.g. Dara"
+      },
+      "goalLabel": {
+        "km": "អ្នកកំពុងសន្សំសម្រាប់អ្វី?",
+        "en": "What are you saving for?"
+      },
+      "cta": {
+        "km": "បន្ត",
+        "en": "Continue"
+      }
+    },
+    "done": {
+      "title": {
+        "km": "រួចរាល់ហើយ ដារ៉ា!",
+        "en": "You're all set, Dara!"
+      },
+      "body": {
+        "km": "កូនជ្រូករបស់អ្នក កំពុងរង់ចាំកាក់ដំបូងហើយ។",
+        "en": "Your piggy bank is waiting for its first coin."
+      },
+      "cta": {
+        "km": "ទៅទំព័រដើម",
+        "en": "Go to Home"
+      }
+    }
+  },
+  "jars": {
+    "title": {
+      "km": "ពាងសន្សំ",
+      "en": "Goal Jars"
+    },
+    "totalSaved": {
+      "km": "សន្សំសរុប",
+      "en": "Total saved"
+    },
+    "active": {
+      "km": "{n} ពាងកំពុងសន្សំ",
+      "en": "{n} active jars"
+    },
+    "new": {
+      "km": "បង្កើតពាងថ្មី",
+      "en": "New jar"
+    },
+    "filter": {
+      "active": {
+        "km": "កំពុងសន្សំ",
+        "en": "Saving"
+      },
+      "done": {
+        "km": "បានសម្រេច",
+        "en": "Reached"
+      }
+    },
+    "activeCount": {
+      "km": "3 ពាងកំពុងសន្សំ",
+      "en": "3 active jars"
+    }
+  },
+  "createJar": {
+    "title": {
+      "km": "បង្កើតពាងថ្មី",
+      "en": "Create a new jar"
+    },
+    "nameLabel": {
+      "km": "ឈ្មោះពាង",
+      "en": "Jar name"
+    },
+    "namePlaceholder": {
+      "km": "ឧ. ដើរលេងកែប",
+      "en": "e.g. Kep beach trip"
+    },
+    "targetLabel": {
+      "km": "ចំនួនគោលដៅ",
+      "en": "Target amount"
+    },
+    "dateLabel": {
+      "km": "ថ្ងៃកំណត់",
+      "en": "Target date"
+    },
+    "iconLabel": {
+      "km": "ជ្រើសរើសរូបតំណាង",
+      "en": "Pick an icon"
+    },
+    "cta": {
+      "km": "បង្កើតពាង",
+      "en": "Create jar"
+    }
+  },
+  "homeExtra": {
+    "recent": {
+      "km": "សកម្មភាពថ្មីៗ",
+      "en": "Recent activity"
+    },
+    "points": {
+      "km": "ថ្ងៃជាប់គ្នា",
+      "en": "day streak"
+    },
+    "hello": {
+      "km": "សួស្ដី,",
+      "en": "Hello,"
+    },
+    "wallet": {
+      "km": "ប្រាក់សន្សំសរុប",
+      "en": "Total savings"
+    },
+    "budgetLeft": {
+      "km": "ថវិកានៅសល់",
+      "en": "Budget left"
+    },
+    "streakCard": {
+      "km": "ការសន្សំជាប់គ្នា",
+      "en": "Your streak"
+    }
+  },
+  "profilePage": {
+    "title": {
+      "km": "គណនី",
+      "en": "Profile"
+    },
+    "personal": {
+      "km": "ព័ត៌មានផ្ទាល់ខ្លួន",
+      "en": "Personal"
+    },
+    "account": {
+      "km": "ព័ត៌មានគណនី",
+      "en": "Account info"
+    },
+    "changeLanguage": {
+      "km": "ប្ដូរភាសា",
+      "en": "Change language"
+    }
+  },
+  "sample": {
+    "name": {
+      "km": "ដារ៉ា",
+      "en": "Dara"
+    },
+    "fullName": {
+      "km": "ដារ៉ា សុខ",
+      "en": "Dara Sok"
+    }
+  },
+  "goal": {
+    "phone": {
+      "km": "ទូរស័ព្ទថ្មី",
+      "en": "New phone"
+    },
+    "gift": {
+      "km": "កាដូ",
+      "en": "Gifts"
+    }
+  },
+  "jar": {
+    "tuition": {
+      "km": "ថ្លៃសិក្សា ឆមាសទី២",
+      "en": "Semester 2 tuition"
+    },
+    "kep": {
+      "km": "ដើរលេងកែប",
+      "en": "Kep beach trip"
+    },
+    "emergency": {
+      "km": "ប្រាក់បម្រុង",
+      "en": "Emergency fund"
+    },
+    "ny": {
+      "km": "ចូលឆ្នាំខ្មែរ",
+      "en": "Khmer New Year"
+    },
+    "tuitionShort": {
+      "km": "ថ្លៃសិក្សា",
+      "en": "Tuition"
+    },
+    "kepShort": {
+      "km": "ដើរលេងកែប",
+      "en": "Kep trip"
+    },
+    "emergencyShort": {
+      "km": "ប្រាក់បម្រុង",
+      "en": "Emergency"
+    }
+  },
+  "act": {
+    "tuck": {
+      "km": "ញាត់ចូលពាង",
+      "en": "Tucked into jar"
+    },
+    "coffee": {
+      "km": "កាហ្វេទឹកដោះគោ",
+      "en": "Iced latte"
+    },
+    "tuktuk": {
+      "km": "រ៉ឺម៉កទៅសាលា",
+      "en": "Tuk-tuk to campus"
+    },
+    "lunch": {
+      "km": "បាយឆាសាច់មាន់",
+      "en": "Chicken fried rice"
+    },
+    "topup": {
+      "km": "កាតទូរស័ព្ទ",
+      "en": "Phone top-up"
+    },
+    "salary": {
+      "km": "ប្រាក់ខែ → ពាង",
+      "en": "Pay day → jar"
+    }
+  },
+  "date": {
+    "today": {
+      "km": "ថ្ងៃនេះ",
+      "en": "Today"
+    },
+    "nov26": {
+      "km": "26 វិច្ឆិកា",
+      "en": "Nov 26"
+    },
+    "nov20": {
+      "km": "20 វិច្ឆិកា",
+      "en": "Nov 20"
+    }
+  }
+}

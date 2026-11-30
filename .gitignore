@@ -1,0 +1,5 @@
+# Reference photos of another app (study only, not ours to publish)
+clone-lucky/
+# Third-party style guide PDF
+*.pdf
+.DS_Store
